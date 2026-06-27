@@ -1,0 +1,4 @@
+model,cv_f1_ort,cv_f1_std
+Lojistik Regresyon,0.9747,0.0026
+Rastgele Orman,0.9998,0.0002
+XGBoost,0.996,0.001

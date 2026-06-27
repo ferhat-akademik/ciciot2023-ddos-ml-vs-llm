@@ -1,0 +1,40 @@
+{
+  "mcnemar": {
+    "Lojistik Regresyon vs Rastgele Orman": {
+      "b": 0,
+      "c": 141,
+      "p_deger": 0.0,
+      "anlamli_05": true
+    },
+    "Lojistik Regresyon vs XGBoost": {
+      "b": 2,
+      "c": 134,
+      "p_deger": 0.0,
+      "anlamli_05": true
+    },
+    "Rastgele Orman vs XGBoost": {
+      "b": 9,
+      "c": 0,
+      "p_deger": 0.003906,
+      "anlamli_05": true
+    }
+  },
+  "wilcoxon": {
+    "Lojistik Regresyon vs Rastgele Orman": {
+      "istatistik": 0.0,
+      "p_deger": 0.0625,
+      "anlamli_05": false
+    },
+    "Lojistik Regresyon vs XGBoost": {
+      "istatistik": 0.0,
+      "p_deger": 0.0625,
+      "anlamli_05": false
+    },
+    "Rastgele Orman vs XGBoost": {
+      "istatistik": 0.0,
+      "p_deger": 0.0625,
+      "anlamli_05": false
+    }
+  },
+  "not": "McNemar: ikili test (45.000 örnek); Wilcoxon: 5-katlı CV kat skorları."
+}

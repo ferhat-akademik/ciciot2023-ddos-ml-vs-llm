@@ -1,0 +1,68 @@
+{
+  "egitim_satir": 105000,
+  "test_satir": 45000,
+  "oznitelik_sayisi": 46,
+  "kategorik_oznitelik": [],
+  "sayisal_oznitelik_sayisi": 46,
+  "eksik_deger": 0,
+  "sabit_sutunlar": [
+    "ece_flag_number",
+    "cwr_flag_number",
+    "Telnet",
+    "SMTP",
+    "SSH",
+    "IRC",
+    "DHCP"
+  ],
+  "egitim_ikili_dagilim": {
+    "Saldırı": 101739,
+    "Normal": 3261
+  },
+  "test_ikili_dagilim": {
+    "Saldırı": 43602,
+    "Normal": 1398
+  },
+  "egitim_kategori_dagilim": {
+    "ICMP_Flood": 21491,
+    "UDP_Flood": 16150,
+    "TCP_Flood": 13497,
+    "PSHACK_Flood": 12312,
+    "SYN_Flood": 12211,
+    "RSTFINFlood": 12102,
+    "SynonymousIP_Flood": 10751,
+    "Normal": 3261,
+    "ICMP_Fragmentation": 1362,
+    "ACK_Fragmentation": 857,
+    "UDP_Fragmentation": 857,
+    "HTTP_Flood": 83,
+    "SlowLoris": 66
+  },
+  "test_kategori_dagilim": {
+    "ICMP_Flood": 9210,
+    "UDP_Flood": 6922,
+    "TCP_Flood": 5785,
+    "PSHACK_Flood": 5276,
+    "SYN_Flood": 5234,
+    "RSTFINFlood": 5186,
+    "SynonymousIP_Flood": 4607,
+    "Normal": 1398,
+    "ICMP_Fragmentation": 584,
+    "ACK_Fragmentation": 367,
+    "UDP_Fragmentation": 367,
+    "HTTP_Flood": 36,
+    "SlowLoris": 28
+  },
+  "protokol_paylari": {
+    "TCP": 0.6103,
+    "UDP": 0.1568,
+    "ICMP": 0.2171,
+    "ARP": 0.0,
+    "HTTP": 0.0515,
+    "HTTPS": 0.0535,
+    "DNS": 0.0
+  },
+  "ikili_dengesizlik_orani": 31.2,
+  "ornek_boyut": 150000,
+  "test_payi": 0.3,
+  "seed": 42
+}

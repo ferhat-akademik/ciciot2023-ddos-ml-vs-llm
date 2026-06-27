@@ -1,0 +1,3 @@
+model,aile,prompt,dogruluk,f1_makro
+llama3.2:3b,Meta Llama,P2_TR_zengin,0.41,0.2908
+llama3.2:3b,Meta Llama,P1_TR_sade,0.34,0.3376

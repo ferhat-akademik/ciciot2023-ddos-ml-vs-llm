@@ -1,0 +1,53 @@
+{
+  "ornek_sayisi": 200,
+  "llm_model": "gemini-2.5-flash",
+  "ana_prompt": "P2_TR_zengin",
+  "dogruluk": {
+    "Klasik ML": 1.0,
+    "LLM (zero-shot)": 0.905
+  },
+  "f1_makro": {
+    "Klasik ML": 1.0,
+    "LLM (zero-shot)": 0.9049
+  },
+  "klasik_metrik": {
+    "dogruluk": 1.0,
+    "kesinlik_makro": 1.0,
+    "duyarlilik_makro": 1.0,
+    "f1_makro": 1.0
+  },
+  "llm_metrik": {
+    "dogruluk": 0.905,
+    "kesinlik_makro": 0.907,
+    "duyarlilik_makro": 0.905,
+    "f1_makro": 0.9049
+  },
+  "llm_fpr": 0.06,
+  "dogruluk_ci95": {
+    "Klasik ML": [
+      1.0,
+      1.0
+    ],
+    "LLM (zero-shot)": [
+      0.86,
+      0.94
+    ]
+  },
+  "gecikme_sn": {
+    "Klasik ML": 0.000115,
+    "LLM (zero-shot)": 0.554
+  },
+  "gecikme_std_sn": {
+    "LLM (zero-shot)": 0.175
+  },
+  "hizlanma_kat": 4797,
+  "llm_giris_jeton": 97369,
+  "llm_cikis_jeton": 293,
+  "llm_tahmini_maliyet_usd": 0.02994,
+  "llm_tahmini_maliyet_tl": 1.0181,
+  "gecikme_oturumlar_arasi": {
+    "ort_sn": 0.501,
+    "std_sn": 0.002,
+    "oturum_sayisi": 3
+  }
+}

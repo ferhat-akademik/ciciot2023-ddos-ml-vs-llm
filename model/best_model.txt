@@ -1,0 +1,1 @@
+ikili=Rastgele Orman (F1=1.0000); cok=XGBoost (F1=0.9982)

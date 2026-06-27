@@ -1,0 +1,13 @@
+saldiri_turu,adet
+DDoS-ICMP_Flood,21491
+DDoS-UDP_Flood,16150
+DDoS-TCP_Flood,13497
+DDoS-PSHACK_Flood,12312
+DDoS-SYN_Flood,12211
+DDoS-RSTFINFlood,12102
+DDoS-SynonymousIP_Flood,10751
+DDoS-ICMP_Fragmentation,1362
+DDoS-ACK_Fragmentation,857
+DDoS-UDP_Fragmentation,857
+DDoS-HTTP_Flood,83
+DDoS-SlowLoris,66

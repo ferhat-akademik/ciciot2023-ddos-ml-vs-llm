@@ -1,0 +1,4 @@
+gorulmeyen_tur,test_akis,ml_duyarlilik,normal_fpr
+SlowLoris,28,0.6786,0.0
+HTTP_Flood,36,1.0,0.0
+SYN_Flood,5234,1.0,0.0

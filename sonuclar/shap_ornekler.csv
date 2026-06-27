@@ -1,0 +1,3 @@
+rol,indeks,gercek,tahmin,label
+dogru_saldiri,0,1,1,DDoS-RSTFINFlood
+yanlis,6414,1,0,DDoS-ICMP_Fragmentation

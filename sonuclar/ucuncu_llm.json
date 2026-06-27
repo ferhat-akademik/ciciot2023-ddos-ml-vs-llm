@@ -1,0 +1,20 @@
+{
+  "model": "llama3.2:3b",
+  "ornek_sayisi": 100,
+  "kayitlar": [
+    {
+      "model": "llama3.2:3b",
+      "aile": "Meta Llama",
+      "prompt": "P2_TR_zengin",
+      "dogruluk": 0.41,
+      "f1_makro": 0.2908
+    },
+    {
+      "model": "llama3.2:3b",
+      "aile": "Meta Llama",
+      "prompt": "P1_TR_sade",
+      "dogruluk": 0.34,
+      "f1_makro": 0.3376
+    }
+  ]
+}

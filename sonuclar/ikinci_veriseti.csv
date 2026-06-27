@@ -1,0 +1,2 @@
+veri_kumesi,model,egitim_kayit,test_kayit,dogruluk,f1_makro,kesinlik_makro,duyarlilik_makro,mcc,fpr,roc_auc
+NSL-KDD (KDDTest+),XGBoost (ikili),125973,22544,0.7892,0.7887,0.8232,0.8114,0.6345,0.02822,0.9669

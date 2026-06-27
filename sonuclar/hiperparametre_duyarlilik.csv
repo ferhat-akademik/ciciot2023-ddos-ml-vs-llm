@@ -1,0 +1,10 @@
+model,yapilandirma,f1_makro,fpr,egitim_sure_sn,secili
+Lojistik Regresyon,C=0.1,0.9703,0.00215,0.14,False
+Lojistik Regresyon,C=1.0,0.9751,0.00215,0.18,True
+Lojistik Regresyon,C=10.0,0.9753,0.00286,0.2,False
+Rastgele Orman,n_estimators=100,1.0,0.0,0.44,False
+Rastgele Orman,n_estimators=200,1.0,0.0,0.82,True
+Rastgele Orman,n_estimators=400,1.0,0.0,1.63,False
+XGBoost,"n_estimators=200, max_depth=6",0.9982,0.0,0.29,False
+XGBoost,"n_estimators=300, max_depth=8",0.9983,0.0,0.41,True
+XGBoost,"n_estimators=500, max_depth=10",0.9983,0.0,0.59,False

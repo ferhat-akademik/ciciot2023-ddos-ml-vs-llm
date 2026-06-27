@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Bu yazılımı veya sonuçları kullanırsanız lütfen aşağıdaki gibi atıf yapın."
+title: >-
+  IoT Ağlarında DDoS Saldırılarının Tespiti: CICIoT2023 Üzerinde Eğitimli Makine
+  Öğrenmesi ile Sıfır-Atış Büyük Dil Modelinin Karşılaştırmalı Analizi
+abstract: >-
+  CICIoT2023 üzerinde klasik makine öğrenmesi modelleri (Lojistik Regresyon, Rastgele Orman,
+  XGBoost) ile sıfır-atış bir büyük dil modelinin (Gemini) doğruluk, genelleme, gecikme ve
+  maliyet açısından karşılaştırması; çapraz-tür genelleme, çapraz-küme (NSL-KDD) doğrulaması,
+  istem ablasyonu, ikinci LLM ailesi (Llama) ve SHAP açıklanabilirliği dâhil.
+type: software
+authors:
+  - family-names: Küten
+    given-names: Ferhat
+    orcid: "https://orcid.org/0009-0002-5125-9277"
+  - family-names: Özalp
+    given-names: Ahmet Nusret
+    orcid: "https://orcid.org/0000-0003-4882-9216"
+date-released: "2026-06-24"
+license: MIT
+keywords:
+  - DDoS detection
+  - Internet of Things
+  - machine learning
+  - XGBoost
+  - large language models
+  - zero-shot learning
+  - explainability
+  - network security
+# Zenodo sürümü yayımlandıktan sonra DOI buraya eklenecek:
+# doi: "10.5281/zenodo.XXXXXXX"

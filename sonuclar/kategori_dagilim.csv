@@ -1,0 +1,14 @@
+kategori,egitim,test,egitim_oran
+Normal,3261,1398,0.0311
+ICMP_Flood,21491,9210,0.2047
+UDP_Flood,16150,6922,0.1538
+TCP_Flood,13497,5785,0.1285
+PSHACK_Flood,12312,5276,0.1173
+SYN_Flood,12211,5234,0.1163
+RSTFINFlood,12102,5186,0.1153
+SynonymousIP_Flood,10751,4607,0.1024
+ICMP_Fragmentation,1362,584,0.013
+ACK_Fragmentation,857,367,0.0082
+UDP_Fragmentation,857,367,0.0082
+HTTP_Flood,83,36,0.0008
+SlowLoris,66,28,0.0006

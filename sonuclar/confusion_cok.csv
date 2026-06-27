@@ -1,0 +1,14 @@
+,Normal,ICMP_Flood,UDP_Flood,TCP_Flood,PSHACK_Flood,SYN_Flood,RSTFINFlood,SynonymousIP_Flood,ICMP_Fragmentation,ACK_Fragmentation,UDP_Fragmentation,HTTP_Flood,SlowLoris
+Normal,1398,0,0,0,0,0,0,0,0,0,0,0,0
+ICMP_Flood,1,9208,0,0,0,0,0,0,1,0,0,0,0
+UDP_Flood,0,0,6922,0,0,0,0,0,0,0,0,0,0
+TCP_Flood,0,0,0,5785,0,0,0,0,0,0,0,0,0
+PSHACK_Flood,0,0,0,0,5276,0,0,0,0,0,0,0,0
+SYN_Flood,0,0,0,1,0,5233,0,0,0,0,0,0,0
+RSTFINFlood,0,0,0,0,0,0,5186,0,0,0,0,0,0
+SynonymousIP_Flood,0,0,0,0,0,4,0,4603,0,0,0,0,0
+ICMP_Fragmentation,0,0,0,0,0,0,0,0,584,0,0,0,0
+ACK_Fragmentation,1,0,0,0,0,0,0,0,0,366,0,0,0
+UDP_Fragmentation,0,0,0,0,0,0,0,0,0,0,367,0,0
+HTTP_Flood,0,0,0,0,0,0,0,0,0,0,0,36,0
+SlowLoris,0,0,0,0,0,0,0,0,0,1,0,0,27

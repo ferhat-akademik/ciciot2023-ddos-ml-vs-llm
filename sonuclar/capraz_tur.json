@@ -1,0 +1,34 @@
+{
+  "gorulmeyen_turler": [
+    "SlowLoris",
+    "HTTP_Flood",
+    "SYN_Flood"
+  ],
+  "aciklama": "Her tür eğitimden çıkarılarak ikili XGBoost eğitildi; görülmemiş türün test akışlarında tespit duyarlılığı ölçüldü. LLM eğitimsiz (sıfır-atış) olduğundan tüm türler onun için görülmemiştir.",
+  "kayitlar": [
+    {
+      "gorulmeyen_tur": "SlowLoris",
+      "test_akis": 28,
+      "ml_duyarlilik": 0.6786,
+      "normal_fpr": 0.0,
+      "llm_ornek": 28,
+      "llm_duyarlilik": 0.0
+    },
+    {
+      "gorulmeyen_tur": "HTTP_Flood",
+      "test_akis": 36,
+      "ml_duyarlilik": 1.0,
+      "normal_fpr": 0.0,
+      "llm_ornek": 36,
+      "llm_duyarlilik": 0.0556
+    },
+    {
+      "gorulmeyen_tur": "SYN_Flood",
+      "test_akis": 5234,
+      "ml_duyarlilik": 1.0,
+      "normal_fpr": 0.0,
+      "llm_ornek": 60,
+      "llm_duyarlilik": 0.9333
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DDoS Saldırı Tespiti — ML & LLM Canlı Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛡️ DDoS Saldırı Tespiti</h1>
+    <p class="alt">
+      CICIoT2023 · Eğitimli makine öğrenmesi modeli (Rastgele Orman) ile büyük dil modelinin
+      (Gemini, sıfır-atış) <b>canlı</b> karşılaştırması.
+    </p>
+    <nav class="nav">
+      <a class="aktif" href="/">🔎 Canlı Demo</a>
+      <a href="/senaryolar">📋 Örnek Senaryolar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="kart">
+      <h2>1. Ağ akışını tanımla</h2>
+      <div class="satir">
+        <label>Hazır örnek
+          <select id="ornek"></select>
+        </label>
+        <span class="ipucu">Bir örnek seç ya da aşağıdaki akış özniteliklerini elle düzenle.</span>
+      </div>
+
+      <div class="grid" id="alanlar"></div>
+
+      <div class="butonlar">
+        <button id="btnML" class="birincil">🔎 ML ile Tahmin Et</button>
+        <button id="btnLLM" class="ikincil">🤖 ML vs LLM Karşılaştır</button>
+      </div>
+    </section>
+
+    <section class="kart" id="sonucKart" hidden>
+      <h2>2. Sonuç</h2>
+      <div class="sonuc-grid">
+        <div class="sonuc-kutu" id="mlKutu">
+          <h3>Eğitimli Model (Rastgele Orman)</h3>
+          <div class="rozet" id="mlRozet">—</div>
+          <div class="bar"><div id="mlBar"></div></div>
+          <p id="mlDetay" class="alt"></p>
+        </div>
+        <div class="sonuc-kutu" id="llmKutu">
+          <h3>LLM (Gemini · sıfır-atış)</h3>
+          <div class="rozet" id="llmRozet">—</div>
+          <p id="llmDetay" class="alt"></p>
+        </div>
+      </div>
+      <div id="uyusma" class="uyusma"></div>
+    </section>
+
+    <section class="kart">
+      <h2>3. Model performansı (CICIoT2023 test)</h2>
+      <div id="metrik">Yükleniyor…</div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="alt">Veri İletişimi ve Bilgisayar Ağları — Dönem Çalışması ·
+      Model akış başına &lt;1 ms; LLM ~saniye + jeton maliyeti.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

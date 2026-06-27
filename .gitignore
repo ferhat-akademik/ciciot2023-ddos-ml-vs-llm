@@ -1,0 +1,35 @@
+# Sırlar / ortam değişkenleri
+.env
+*.env
+!.env.example
+
+# Sanal ortamlar
+.venv/
+.venv*/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Ham veri (kaynaklarından indirilir; bkz. kod/data/README.md)
+kod/data/
+**/IoT_Intrusion.csv
+**/KDDTrain+*.txt
+**/KDDTest+*.txt
+
+# Kimlik bilgileri
+kaggle.json
+*credentials*.json
+*serviceaccount*.json
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Çalışma logu (yeniden üretilir; makine yolu içerebilir)
+sonuclar/run_log.txt
